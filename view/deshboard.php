@@ -44,7 +44,7 @@
          <!-- Tag Replace End -->
 
          <!-- Class Replace Start -->
-         <h3><?php esc_html_e("Replace Class", "html-tag-and-class-replace"); ?></h3>
+         <h3 class="replace"><?php esc_html_e("Replace Class", "html-tag-and-class-replace"); ?></h3>
          <div class="repeater-box">
             <div id="class-repeater-container" class="repeater-container">
                <?php
@@ -89,5 +89,35 @@
          </p>
 
       </form>
+
+      <div class="jh-link-boxs">
+
+         <div class="jh-link-box">
+            <a href="http://wpassisthub.com/contact/" target="_blank">
+               <img src="<?php echo $this->plugin->url; ?>assets/admin/images/jh-custom-service.png" alt="<?php esc_html_e("Custom Service","admin-login-url-change"); ?>">
+               <h3><?php esc_html_e("More Services","admin-login-url-change"); ?></h3>
+               <p><?php esc_html_e("We offer custom plugin development, website design, speed optimization, and full site customization—tailored to meet your unique needs and enhance your WordPress site's performance and functionality.","admin-login-url-change"); ?></p>
+               <span><?php esc_html_e("Contact Us","admin-login-url-change"); ?></span>
+            </a>
+         </div>
+         <div class="jh-link-box">
+            <a href="http://wpassisthub.com/contact/" target="_blank">
+               <img src="<?php echo $this->plugin->url; ?>assets/admin/images/jh-mail.png" alt="<?php esc_html_e("Mail","admin-login-url-change"); ?>">
+               <h3><?php esc_html_e("Mail Support","admin-login-url-change"); ?></h3>
+               <p><?php esc_html_e("Get reliable mail support from our team—fast, friendly assistance for your WordPress issues right in your inbox.","admin-login-url-change"); ?></p>
+               <span><?php esc_html_e("Contact Us","admin-login-url-change"); ?></span>
+               
+            </a>
+         </div>
+         <div class="jh-link-box">
+            <a href="http://wpassisthub.com/" target="_blank">
+               <img src="<?php echo $this->plugin->url; ?>assets/admin/images/jh-comment.png" alt="<?php esc_html_e("Live Chat","admin-login-url-change"); ?>">
+               <h3><?php esc_html_e("Live Chat","admin-login-url-change"); ?></h3>
+               <p><?php esc_html_e("Connect with us instantly through live chat for quick, real-time support and solutions to your WordPress questions and issues.","admin-login-url-change"); ?></p>
+               <span><?php esc_html_e("Contact Us","admin-login-url-change"); ?></span>
+            </a>
+         </div>
+
+      </div>
    </div>
 </div>

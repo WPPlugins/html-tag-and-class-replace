@@ -2,11 +2,12 @@
 Contributors: jahidcse
 Tags: html code, css class, footer code, html class, h1 replace, a tag replace, insert code, div replace, id replace, tag replace, seo, wp developers
 Requires at least: 4.7
-Tested up to: 6.7
-Stable tag: 1.1.0
+Tested up to: 6.8
+Stable tag: 1.1.1
 Requires PHP: 5.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Donate link: https://wpassisthub.com/
 
 Allows you to Replace any HTML Tag and Class of your WordPress WebSite. 
 
@@ -59,6 +60,11 @@ Yes.
 1. Settings
 
 == Changelog ==
+
+= 1.1.1 =
+
+* Fixed: Deprecated issue Fixed
+* Added: Compatibility with WordPress 6.8
 
 = 1.1.0 =
 
