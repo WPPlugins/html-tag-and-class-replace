@@ -1,9 +1,9 @@
 === HTML Tag and Class Replace ===
 Contributors: jahidcse
-Tags: html code, css class, footer code, html class, h1 replace, a tag replace, insert code, div replace, id replace, tag replace, seo, wp developers
+Tags: css class, html class, div replace, id replace, tag replace
 Requires at least: 4.7
-Tested up to: 7.0
-Stable tag: 1.1.2
+Tested up to: 7.1
+Stable tag: 1.1.3
 Requires PHP: 5.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -59,6 +59,10 @@ Yes.
 1. Settings
 
 == Changelog ==
+
+= 1.1.3 =
+
+* Added: Compatibility with WordPress 7.1
 
 = 1.1.2 =
 

@@ -3,9 +3,9 @@
  * Plugin Name:       HTML Tag and Class Replace
  * Plugin URI:        https://wordpress.org/plugins/html-tag-and-class-replace/
  * Description:       Allows you to Replace any HTML Tag and Class of your WordPress WebSite.
- * Version:           1.1.2
+ * Version:           1.1.3
  * Requires at least: 4.7
- * Tested up to: 7.0
+ * Tested up to: 7.1
  * Requires PHP:      5.3
  * Author:            jahidcse
  * Author URI:        https://profiles.wordpress.org/jahidcse/
@@ -35,7 +35,7 @@ class HTMLtagreplace {
     $this->plugin->displayName              = 'Tag and Class Replace';
     $this->plugin->folder                   = plugin_dir_path( __FILE__ );
     $this->plugin->url                      = plugin_dir_url( __FILE__ );
-    define( 'HTMLTagReplace_VERSION', '1.1.2' );
+    define( 'HTMLTagReplace_VERSION', '1.1.3' );
     define( 'HTMLTagReplace_URL', plugin_dir_url( __FILE__ ) );
 
     /**
