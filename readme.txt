@@ -1,64 +1,73 @@
 === HTML Tag and Class Replace ===
 Contributors: jahidcse
-Tags: css class, html class, div replace, id replace, tag replace
-Requires at least: 4.7
-Tested up to: 7.1
-Stable tag: 1.1.3
-Requires PHP: 5.3
+Tags: html tag, css class, heading tag, replace, html
+Requires at least: 6.0
+Tested up to: 7.2
+Stable tag: 1.2.0
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Allows you to Replace any HTML Tag and Class of your WordPress WebSite. 
+Replace HTML tags and CSS classes on your website without editing theme or plugin files.
 
 == Description ==
 
-HTML Tag and Class Replace is a lightweight and user-friendly WordPress plugin designed to let you easily replace HTML tags and classes across your website. Whether you're optimizing for SEO, improving design consistency, or customizing your theme, this plugin simplifies the process with just a few clicks.
+Sometimes a theme or plugin prints an h6 where you need an h2, or uses a class name that clashes with your styles. This plugin lets you change it from a settings page, with no template edits.
 
-<strong>Features:</strong>
+= What you can do =
 
-* Effortlessly replace any HTML tag for better semantic structure and SEO optimization.
-* Modify or replace HTML classes to enhance your website’s styling and consistency.
-* Perfect for bloggers, developers, and website owners aiming for more control over their site's HTML output.
+* Turn any HTML tag into another, such as h6 to h2 or div to section
+* Target only some tags with a CSS selector, such as `.widget h6`
+* Rename a class everywhere it is used, or remove it
+* Add as many rules as you need
 
-<strong>Injection Locations:</strong>
+Text, classes, IDs and other attributes stay in place when a tag is replaced.
 
-1. Header Section
-2. Body Section
-3. Footer Section
+= How it works =
 
-<strong>Why Choose HTML Tag and Class Replace?</strong>
-
-It’s a quick and powerful solution that helps you make critical HTML updates without diving deep into your website’s codebase.
-
+Replacements run in the visitor's browser when the page loads. Your theme, plugins and content are not modified, so turning the plugin off brings back the original HTML. The script loads only when you have rules.
 
 == Installation ==
 
-1. Install HTML Tag and Class Replace by uploading the `html-tag-and-class-replace` directory to the `/wp-content/plugins/` directory.
-2. Activate HTML Tag and Class Replace through the `Plugins` menu in WordPress.
-3. The page will redirect you to the settings Page.
-4. You can change this option any time you want by going to the `Settings > Tag and Class Replace` menu.
-
-
-== Notes ==
-HTML Tag and Class Replace is the easy way to replace your website tag and class in your WordPress header, body and footer.
-
+1. In your dashboard, go to Plugins > Add New and search for "HTML Tag and Class Replace".
+2. Install and activate the plugin.
+3. Go to Settings > Tag and Class Replace and add your rules.
 
 == Frequently Asked Questions ==
 
-= Can I use HTML Tag and Class Replace for Solveing SEO issue? =
+= How do I replace only some tags? =
 
-Yes.
+Use a CSS selector as the old tag. For example, `.widget h6` changes only h6 tags inside an element with the class `widget`.
 
-= Can I use HTML Tag and Class Replace for replace Div Class name ? =
+= Why does View Source still show the old tag? =
 
-Yes.
+Replacements run in the browser after the page arrives. Right-click the element and choose Inspect to see the result.
 
+= Does this help with SEO? =
+
+It can correct heading levels for search engines that run JavaScript. Tools that read only the original HTML will not see the change.
+
+= Will my design change when I replace a tag? =
+
+It can. Styles written for the old tag no longer apply, so check the page after you add a rule.
 
 == Screenshots ==
 
 1. Settings
 
 == Changelog ==
+
+= 1.2.0 =
+
+* Security: Only administrators can save replacement rules, and new tags are limited to valid tag names. Please update
+* Added: Compatibility with WordPress 7.2
+* Added: Leave the new class empty to remove a class
+* Improved: Redesigned settings page; your saved rules are kept
+* Improved: The front-end script loads only when there are rules to run
+* Fixed: One invalid rule stopped all the others
+* Fixed: Buttons, forms and scripts inside a replaced tag could stop working or run twice
+* Fixed: Selectors containing quotes were saved incorrectly
+* Changed: Requires WordPress 6.0 and PHP 7.4
 
 = 1.1.3 =
 
@@ -112,3 +121,8 @@ Yes.
 
 = 1.0.0 =
 * Initial version
+
+== Upgrade Notice ==
+
+= 1.2.0 =
+Security release: only administrators can save rules now. Your saved rules are kept.
